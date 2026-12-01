@@ -200,7 +200,7 @@ const ContentForm = ({ content, full, toolbar, idioma, lang }) => {
                             : contentHeight
                         : "auto",
                 }}
-                className="transition-all duration-300 ease-in-out overflow-hidden"
+                className="transition-all duration-300 ease-in-out overflow-clip flow-root"
             >
                 <div ref={contentInnerRef} className="mt-10">
                     <form onSubmit={handleSubmit}>
