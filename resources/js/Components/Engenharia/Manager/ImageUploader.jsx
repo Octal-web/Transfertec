@@ -89,8 +89,8 @@ export const ImageUploader = ({ onUpload, crop, size, uploadStatus }) => {
                     const { blob, originalFile } =
                         await resizeAndCropImage(file);
                     return crop
-                        ? { original: originalFile }
-                        : { resized: blob, original: originalFile };
+                        ? { resized: blob, original: originalFile }
+                        : { original: originalFile };
                 }),
             );
 
